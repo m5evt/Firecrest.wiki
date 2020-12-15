@@ -10,7 +10,7 @@ At power up the Firecrest loads the VFO screen. The main frequency and battery s
 !https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_24.bmp!
 < 9.16 V
 !https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_34.bmp!
-
+< 9.51 V
 !https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_44.bmp!
 
 | Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Further info |
