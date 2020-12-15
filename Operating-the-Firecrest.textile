@@ -13,12 +13,19 @@ At power up the Firecrest loads the VFO screen. The main frequency and battery s
 
 !https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_44.bmp!
 
-| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | 
-| 1  | RIT  | -RIT freq | +RIT freq | S
-| 2  | Volume  | - volume | + volume | 
+| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Further info |
+| 1  | RIT  | -RIT freq | +RIT freq | |
+| 2  | Volume  | - volume | + volume | Press encoder once more to return to default screen |
 
-| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | 
-| 3  | Frequency Step  | - Step | + Step | 1, 10, 50, 100, 250 Hz VFO steps |
-| 4  | Tune  | Key TX | Key TX | Key down TX stops Tune.
-| 5  | M1P  | CQ SOTA CQ SOTA de <CALL> <CALL> pse k | CQ CQ CQ de <CALL> <CALL> pse k| Key down TX stops Tune.
-| 6  | M1R  | Record callsign | Record callsign | Keyer slows down to 12 wpm. "e e e e t" is announced by the keyer to "synchronise" the user with the keyer speed.
+To access the secondary menu, a longer (2 second) press of the encoder is needed.
+
+| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Description |
+| 3  | STEP  | Cycle | Cycle | 1, 10, 50, 100, 250 Hz VFO steps |
+| 4  | Tune  | Key TX | Key TX | Key down TX stops Tune |
+| 5  | M1P  | CQ SOTA CQ SOTA de <CALL> <CALL> pse k | CQ CQ CQ de <CALL> <CALL> pse k| Key down TX stops Tune |
+| 6  | M1R  | Record callsign | Record callsign | Keyer slows down to 12 wpm. "e e e e t" is announced by the keyer to "synchronise" the user with the keyer speed |
+| 7  | WPM  | -WPM | +WPM | Range 12 to 50 words per minute |
+| 8  | KMOD  | Cycle | Cycle | Iambic A, Iambic B, Ultimatic, Straight key |
+| 8  | FIL  | Cycle | Cycle | Audio filter wide(W)/narrow(N) |
+| 9  | MAR  | -Time | +Time | Memory auto replay, if not key interrupts a memory play (M1P), the radio will automatically replay the memory after time MAR |
+| 10  | BAND  | -Band | +Band | Change band. Press encoder once more to return to the default screen |
