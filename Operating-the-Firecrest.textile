@@ -1,0 +1,16 @@
+Default screen 
+
+At power up the Firecrest loads the VFO screen. The main frequency and battery state are displayed. At present the battery state is as follows:
+
+< 8.30 V 
+
+< 8.73 V
+
+< 8.87 V 
+
+< 9.16 V
+
+| Menu number   | Description |
+| ------------- | ------------- |
+| 1  | Content Cell  |
+| 2  | Content Cell  |
