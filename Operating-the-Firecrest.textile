@@ -21,7 +21,7 @@ To access the secondary menu, a longer (2 second) press of the encoder is needed
 
 | Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Description |
 | 3  | STEP  | Cycle | Cycle | 1, 10, 50, 100, 250 Hz VFO steps |
-| 4  | Tune  | Key TX | Key TX | Key down TX stops Tune |
+| 4  | Tune  | Key TX | Key TX | Key down TX stops Tune, VSWR will be displayed |
 | 5  | M1P  | CQ SOTA CQ SOTA de <CALL> <CALL> pse k | CQ CQ CQ de <CALL> <CALL> pse k| Key down TX stops Tune |
 | 6  | M1R  | Record callsign | Record callsign | Keyer slows down to 12 wpm. "e e e e t" is announced by the keyer to "synchronise" the user with the keyer speed |
 | 7  | WPM  | -WPM | +WPM | Range 12 to 50 words per minute |
