@@ -8,5 +8,5 @@ The goal with this project was a high performance receiver with a Class E transm
 
 * [KD1JV AT Sprint](http://www.n5ese.com/atsprint.htm) There is something quite magic with a QRP transceiver in an Altoids tin. I considered an approach along these lines, but I wanted the whole station to be as contained as possible and not have lots of wires.
 
-* W7ZOI has authored many articles and books, each with great photos of QRP radios being used in the mountains. The approach to design set out in these books influenced by approach to design and experimenting with this design.
+* [W7ZOI](http://w7zoi.net/) has authored many articles and books, each with great photos of QRP radios being used in the mountains. The approach to design set out in these books influenced by approach to design and experimenting with this design.
 
