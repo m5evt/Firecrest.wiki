@@ -3,12 +3,15 @@ Default screen
 At power up the Firecrest loads the VFO screen. The main frequency and battery state are displayed. At present the battery state is as follows:
 
 < 8.30 V 
-
+!https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_04.bmp!
 < 8.73 V
-
+!https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_14.bmp!
 < 8.87 V 
-
+!https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_24.bmp!
 < 9.16 V
+!https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_34.bmp!
+
+!https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_44.bmp!
 
 | Menu number   | Description |
 | ------------- | ------------- |
