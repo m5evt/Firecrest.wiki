@@ -10,5 +10,5 @@ Built in SWR meter was chosen as a result of field experience showing that anten
 
 Full CW audio announcement and no display was considered. However, an OLED display was settled upon for the final design.
 
-To achieve a compact design 0603 resistors and capacitors were used. The exception was 0803 capacitors in the TX low pass filters. With a compact design through hole components such as variable capacitors for the RX BPF take up space on both the top and bottom side of the PCB. It must also be noted, to keep cost down, a 2 layer PCB design was chosen.
+To achieve a compact design 0603 resistors and capacitors were used. The exception was 0803 capacitors in the TX low pass filters. With a compact design through hole components such as variable capacitors for the RX band pass filter take up space on both the top and bottom side of the PCB. It must also be noted, to keep cost down, a 2 layer PCB design was chosen.
 
