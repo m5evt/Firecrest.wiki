@@ -13,7 +13,12 @@ At power up the Firecrest loads the VFO screen. The main frequency and battery s
 
 !https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/bat_44.bmp!
 
-| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right |
-| ------------- | ----------- | ------------------- |-------------------- |
-| 1  | RIT  | -RIT freq | +RIT freq |
+| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | 
+| 1  | RIT  | -RIT freq | +RIT freq | S
 | 2  | Volume  | - volume | + volume | 
+
+| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | 
+| 3  | Frequency Step  | - Step | + Step | 1, 10, 50, 100, 250 Hz VFO steps |
+| 4  | Tune  | Key TX | Key TX | Key down TX stops Tune.
+| 5  | M1P  | CQ SOTA CQ SOTA de <CALL> <CALL> pse k | CQ CQ CQ de <CALL> <CALL> pse k| Key down TX stops Tune.
+| 6  | M1R  | Record callsign | Record callsign | Keyer slows down to 12 wpm. "e e e e t" is announced by the keyer to "synchronise" the user with the keyer speed.
