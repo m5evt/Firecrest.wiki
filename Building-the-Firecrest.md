@@ -16,9 +16,16 @@ To modify, the internal switching regulator is disabled on the SSD1306 and a sta
 
 ## Programming the UI board
 
+It is recommended to use [low profile (FA 1023033)](https://uk.farnell.com/harwin/d01-9953242/socket-sil-w-wrap-32way/dp/1023033) IC socket pins for the AVR programming header. This allows the PCB to be installed in a case without fouling against a panel. Flying leads are connected to the header when programming is required.
+
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/programming.jpg)
+
 ## Remaining UI components
 
 The remaining UI components can be added. The SWR bridge should consist of 2 T37-43 inductors with 8 turns on each core. Teflon coated wire has been used to pass through the middle of the core, but this is probably not critical.
+
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/swr.jpg)
+
 
 # Synth board
 
