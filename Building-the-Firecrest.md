@@ -10,6 +10,10 @@ An [Adafuit](https://www.adafruit.com/product/661) Monochrome 128x32 SPI OLED gr
 
 During early testing with this module it was noticed that it contributed a significant additional noise to the receiver. This was found to be the onboard OLED module switch mode power supply. A modification to the module completely eliminated this noise. However, early attempts to fix this resulted in some blown up OLED modules with over voltage to the OLED. Hence, the 8 V regulator on the UI board for the OLED. These blown OLED displays were fixed by ordering some of the cheap Ebay modules and swapping the OLED module onto the Adafruit PCB (this was done with a heatgun on the ribbon cable solder connection). Since installing the regulator, this problem has completely disappeared.
 
+To modify, the internal switching regulator is disabled on the SSD1306 and a stabilised 8 V supply is provided. First, the regulator must be removed, then the resistor changed to be a 500 k ohm resistor, then a flying lead put on the capacitor C6 (on on the capacitor leg shown in the diagram).
+
+https://cdn-learn.adafruit.com/assets/assets/000/036/507/original/lcds___displays_schem.png?1476387070
+
 ## Programming the UI board
 
 ## Remaining UI components
