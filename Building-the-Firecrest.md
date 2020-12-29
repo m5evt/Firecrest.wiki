@@ -1,22 +1,29 @@
+It is recommended that the UI board should be built first.
+
 # UI board
 
-To be written...
+The UI board schematic is split into sections. The power supplies should be built first and the 8 V, 5 V 3.6 V and 3.3 V supplies should be checked with a voltmeter. Next the ATMEGA324 micro controller should be added. Next, the OLED screen. However, first the OLED module needs modification.
+
+## Modifying the OLED display
+
+An [Adafuit](https://www.adafruit.com/product/661) Monochrome 128x32 SPI OLED graphic display was chosen for this design. In hindsight, there are modules using the same SSD1306 driver IC at a fraction of a cost on Ebay. These would have resulted in a reasonable BoM cost reduction. However, these have a different PCB footprint and changing to this now would require a re-design of the UI PCB to change the OLED connector location.
+
+During early testing with this module it was noticed that it contributed a significant additional noise to the receiver. This was found to be the onboard OLED module switch mode power supply. A modification to the module completely eliminated this noise. However, early attempts to fix this resulted in some blown up OLED modules with over voltage to the OLED. Hence, the 8 V regulator on the UI board for the OLED. These blown OLED displays were fixed by ordering some of the cheap Ebay modules and swapping the OLED module onto the Adafruit PCB (this was done with a heatgun on the ribbon cable solder connection). Since installing the regulator, this problem has completely disappeared.
 
 ## Programming the UI board
+
+## Remaining UI components
+
+The remaining UI components can be added. The SWR bridge should consist of 2 T37-43 inductors with 8 turns on each core. Teflon coated wire has been used to pass through the middle of the core, but this is probably not critical.
 
 # Synth board
 
 To be written...
 
-## Modifying the UI board
+## Modifying the synth board
 
 # RF board
 
 To be written...
 
-# Modifying the OLED display
-
-An [Adafuit](https://www.adafruit.com/product/661) Monochrome 128x32 SPI OLED graphic display was chosen for this design. In hindsight, there are modules using the same SSD1306 driver IC at a fraction of a cost on Ebay. These would have resulted in a reasonable BoM cost reduction. However, these have a different PCB footprint and changing to this now would require a re-design of the UI PCB to change the OLED connector location.
-
-During early testing with this module it was noticed that it contributed a significant additional noise to the receiver. This was found to be the onboard OLED module switch mode power supply. A modification to the module completely eliminated this noise. However, early attempts to fix this resulted in some blown up OLED modules with over voltage to the OLED. Hence, the 8 V regulator on the UI board for the OLED. These blown OLED displays were fixed by ordering some of the cheap Ebay modules and swapping the OLED module onto the Adafruit PCB (this was done with a heatgun on the ribbon cable solder connection). Since installing the regulator, this problem has completely disappeared.
 
