@@ -1,4 +1,4 @@
-It is recommended that the UI board should be built first.
+It is recommended that the UI board should be built first. Note when sourcing some components, some are marked as "do not substitute". These are mostly related to the switch mode supply (3.6 V supply to RX) and RX phase network resistors and capacitors. These components could be substituted, but performance may be degraded. These components have been picked for things like low ESR (power supply caps) or small component tolerance to ensure good phase matching on the IQ RX section. For the RX IQ section other designs get around this by making both phase and amplitude variable. However, there was not enough board space for 2 variable resistors.
 
 # UI board
 
