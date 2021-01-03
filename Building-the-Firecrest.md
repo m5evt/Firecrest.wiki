@@ -31,6 +31,8 @@ The remaining UI components can be added. The SWR bridge should consist of 2 T37
 
 To be written...
 
+Care may need to be taken with the SI5351A synthesiser. I have suffered I2C address issues described [here](https://nt7s.com/2014/05/si5351a-investigations-part-5/). However, I purchased these around 5 or 6 years ago, so I imagine the I2C address has maybe stabilised to a known, reliable value now? 
+
 ## Modifying the synth board
 
 # RF board
