@@ -61,17 +61,23 @@ You can see the modified synth board in the following image:
 
 # RF board
 
-To be written...
+| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Further info |
+| 1  | RIT  | -RIT freq | +RIT freq | |
+| 2  | Volume  | - volume | + volume | Press encoder once more to return to default screen |
 
 
+Band specific transmitter LPF values:
 
-|Band | Cb*_1 | Cb*_2 | Cb*_3 | Cb*_4 | L2 L6 | L3 L5 |
+|Band | Cb*_1 | Cb*_2 | Cb*_3 | Cb*_4 | L2/L6 | L3/L5 |
+|-----|------|-------|-------|--------|-------|-------|
 | 40m | 330p | 680p | 330p | 68p | T30-2 | T30-2 |
 | 30m | 220p | 560p | 220p | 47p | T30-2 | T30-2 |
 | 20m | 150p | 330p | 150p | 33p | T30-6 | T30-6 |
 
 Suggested sources for TX capacitors:
+
 |Value | Mouser |
+|------|--------------------|
 | 330p | 77-vj0805d331kxpaj |
 | 680p | 77-vj0805d681kxbaj |
 | 68p | 581-08052u680jat2a |
@@ -81,7 +87,11 @@ Suggested sources for TX capacitors:
 | 150p | 609-251r15s151jv4e |
 | 33p | 609-251r15s330jv4e |
 
+
+Band specific receiver BPF values:
+
 |Band | Cb*_5 | Cb*_6 | Cb*_7 | Cb*_8 | L2/L6 | L3/L5 |
+|-----|------|-------|-------|--------|-------|-------|
 | 40m | 300p | 5.6p | 300p | 33p | T30-2 | T30-2 |
 | 30m | 180p | 5.6p | 150p | 47p | T30-2 | T30-2 |
 | 20m | 120p | 4.7p | 100p | 33p | T30-6 | T30-6 |
