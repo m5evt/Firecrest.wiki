@@ -61,11 +61,6 @@ You can see the modified synth board in the following image:
 
 # RF board
 
-| Menu number   | Description | Rotary Encoder Left |Rotary Encoder Right | Further info |
-| 1  | RIT  | -RIT freq | +RIT freq | |
-| 2  | Volume  | - volume | + volume | Press encoder once more to return to default screen |
-
-
 Band specific transmitter LPF values:
 
 |Band | Cb*_1 | Cb*_2 | Cb*_3 | Cb*_4 | L2/L6 | L3/L5 |
