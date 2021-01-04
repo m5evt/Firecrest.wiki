@@ -7,10 +7,10 @@ It is recommended that the UI board should be built first. Note when sourcing so
 
 1 mm thick FR4 PCBs were used for the build to keep the board stack size down. There is a bit of flex in the boards as a result of this, but it hasn't caused any issues. Again, to keep the board stack down special connectors were sourced from Samtec:
 
-SLW-108-01-G-S Farnell #1668100
-TLW-108-05-G-S Farnell #1668502
-TLW-106-05-G-S Farnell #1668497	
-SLW-106-01-G-S Farnell #1668097
+* SLW-108-01-G-S Farnell #1668100
+* TLW-108-05-G-S Farnell #1668502
+* TLW-106-05-G-S Farnell #1668497	
+* SLW-106-01-G-S Farnell #1668097
 
 These connectors join the UI and RF boards together. The connect the RF and Synth board together, wire leads are soldered to the vias on each board.
 
@@ -34,8 +34,9 @@ It is recommended to use [low profile (FA 1023033)](https://uk.farnell.com/harwi
 
 ![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/programming.jpg)
 
-![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_195153.jpg)
+An Atmel AVR ISP MKII programmer is used and the following photo shows the orientation of the programming header. There are likely lots of compatable clones on Ebay for cheaper versions of the AVR ISP MKII but none of these have been tested. To program, gcc-avr is used. From a Linux command line type "make program" in the git cloned folder [firmware](https://github.com/m5evt/Firecrest/tree/master/firmware). The UI board must be powered to do this.
 
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_195153.jpg)
 
 ## Remaining UI components
 
@@ -46,14 +47,17 @@ The remaining UI components can be added. The SWR bridge should consist of 2 T37
 
 # Synth board
 
-![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_201442.jpg)
-
-![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/under.jpg)
-
-
 Care may need to be taken with the SI5351A synthesiser. I have suffered I2C address issues described [here](https://nt7s.com/2014/05/si5351a-investigations-part-5/). However, I purchased these around 5 or 6 years ago, so I imagine the I2C address has maybe stabilised to a known, reliable value now? I beleive the value uses in the firmware is the more common value. If not, un-comment section i2c.h "//For the old batch of chips".
 
 ## Modifying the synth board
+
+If the gerbers from [here](https://github.com/m5evt/Firecrest/tree/master/hardware/gerbers) are used for an order, the following modifications must be made to the synth board. If creating gerbers from the kicad files [here](https://github.com/m5evt/Firecrest/tree/master/hardware/firecrest_synth), these mods are not necessary.
+
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_201442.jpg)
+
+You can see the modified synth board in the following image:
+
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/under.jpg)
 
 # RF board
 
