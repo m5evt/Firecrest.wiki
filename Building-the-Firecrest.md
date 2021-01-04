@@ -1,4 +1,18 @@
+
+# Sourcing components and boards
+
+The bill of materials for each of the boards can be found [here](https://github.com/m5evt/Firecrest/tree/master/hardware/firecrest_rf/bom), [here](https://github.com/m5evt/Firecrest/tree/master/hardware/firecrest_synth/bom) and [here](https://github.com/m5evt/Firecrest/tree/master/hardware/firecrest_ui/bom).
+
 It is recommended that the UI board should be built first. Note when sourcing some components, some are marked as "do not substitute". These are mostly related to the switch mode supply (3.6 V supply to RX) and RX phase network resistors and capacitors. These components could be substituted, but performance may be degraded. These components have been picked for things like low ESR (power supply caps) or small component tolerance to ensure good phase matching on the IQ RX section. For the RX IQ section other designs get around this by making both phase and amplitude variable. However, there was not enough board space for 2 variable resistors.
+
+1 mm thick FR4 PCBs were used for the build to keep the board stack size down. There is a bit of flex in the boards as a result of this, but it hasn't caused any issues. Again, to keep the board stack down special connectors were sourced from Samtec:
+
+SLW-108-01-G-S Farnell #1668100
+TLW-108-05-G-S Farnell #1668502
+TLW-106-05-G-S Farnell #1668497	
+SLW-106-01-G-S Farnell #1668097
+
+These connectors join the UI and RF boards together. The connect the RF and Synth board together, wire leads are soldered to the vias on each board.
 
 # UI board
 
