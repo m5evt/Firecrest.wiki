@@ -34,6 +34,9 @@ It is recommended to use [low profile (FA 1023033)](https://uk.farnell.com/harwi
 
 ![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/programming.jpg)
 
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_195153.jpg)
+
+
 ## Remaining UI components
 
 The remaining UI components can be added. The SWR bridge should consist of 2 T37-43 inductors with 8 turns on each core. Teflon coated wire has been used to pass through the middle of the core, but this is probably not critical.
@@ -43,7 +46,10 @@ The remaining UI components can be added. The SWR bridge should consist of 2 T37
 
 # Synth board
 
-To be written...
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/IMG_20210101_201442.jpg)
+
+![](https://raw.githubusercontent.com/wiki/m5evt/Firecrest/images/under.jpg)
+
 
 Care may need to be taken with the SI5351A synthesiser. I have suffered I2C address issues described [here](https://nt7s.com/2014/05/si5351a-investigations-part-5/). However, I purchased these around 5 or 6 years ago, so I imagine the I2C address has maybe stabilised to a known, reliable value now? I beleive the value uses in the firmware is the more common value. If not, un-comment section i2c.h "//For the old batch of chips".
 
