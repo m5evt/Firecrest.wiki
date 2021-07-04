@@ -65,8 +65,8 @@ Band specific transmitter LPF values:
 
 |Band | Cb*_1 | Cb*_2 | Cb*_3 | Cb*_4 | L2/L6 | L3/L5 |
 |-----|------|-------|-------|--------|-------|-------|
-| 40m | 330p | 680p | 330p | 68p | T30-2 | T30-2 |
-| 30m | 220p | 560p | 220p | 47p | T30-2 | T30-2 |
+| 40m | 330p | 680p | 330p | 68p | T30-2 18t #26| T30-2 15t #26 |
+| 30m | 220p | 560p | 220p | 47p | T30-2 15t #26 | T30-2 13t #26 |
 | 20m | 150p | 330p | 150p | 33p | T30-6 | T30-6 |
 
 Suggested sources for TX capacitors:
@@ -85,9 +85,9 @@ Suggested sources for TX capacitors:
 
 Band specific receiver BPF values:
 
-|Band | Cb*_5 | Cb*_6 | Cb*_7 | Cb*_8 | L2/L6 | L3/L5 |
+|Band | Cb*_5 | Cb*_6 | Cb*_7 | Cb*_8 | L1/L10 | L4/L8 |
 |-----|------|-------|-------|--------|-------|-------|
 | 40m | 300p | 5.6p | 300p | 33p | T30-2 | T30-2 |
-| 30m | 180p | 5.6p | 150p | 47p | T30-2 | T30-2 |
+| 30m | 180p | 5.6p | 150p | 47p | T30-2 15t #26| T30-2 15t #26 |
 | 20m | 120p | 4.7p | 100p | 33p | T30-6 | T30-6 |
 
