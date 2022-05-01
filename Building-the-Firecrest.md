@@ -47,7 +47,7 @@ The remaining UI components can be added. The SWR bridge should consist of 2 T37
 
 # Synth board
 
-Care may need to be taken with the SI5351A synthesiser. I have suffered I2C address issues described [here](https://nt7s.com/2014/05/si5351a-investigations-part-5/). However, I purchased these around 5 or 6 years ago, so I imagine the I2C address has maybe stabilised to a known, reliable value now? I beleive the value uses in the firmware is the more common value. If not, un-comment section i2c.h "//For the old batch of chips".
+Care may need to be taken with the SI5351A synthesiser. I have suffered I2C address issues described [here](https://nt7s.com/2014/05/si5351a-investigations-part-5/). However, I purchased these circa 2014, so I imagine the I2C address has maybe stabilised to a known, reliable value now? I believe the value used in the firmware is the more common value. If not, un-comment section i2c.h "//For the old batch of chips".
 
 ## Modifying the synth board
 
