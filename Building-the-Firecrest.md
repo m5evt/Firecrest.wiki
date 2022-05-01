@@ -67,7 +67,7 @@ Band specific transmitter LPF values:
 |-----|------|-------|-------|--------|-------|-------|
 | 40m | 330p | 680p | 330p | 68p | T30-2 18t #26| T30-2 15t #26 |
 | 30m | 220p | 560p | 220p | 47p | T30-2 15t #26 | T30-2 13t #26 |
-| 20m | 150p | 330p | 150p | 33p | T30-6 | T30-6 |
+| 20m | 150p | 330p | 150p | 33p | T30-6 13t #26 | T30-6 16t #26 |
 
 Suggested sources for TX capacitors:
 
